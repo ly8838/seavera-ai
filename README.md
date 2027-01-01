@@ -1,12 +1,12 @@
 # SeaVera AI — company site
 
-Static marketing site for **SeaVera AI**, the parent company of **NexusHeart** (nexusheart.me) and **SureVault** (surevault.me). No build step, no framework — plain HTML/CSS/SVG, ready for free static hosting on Vercel.
+Static marketing site for **SeaVera AI**, the parent company of **NexusHeart** (nexusheart.me), **SureVault** (surevault.me), and **Stream of Years** (suiyueliu.com). No build step, no framework — plain HTML/CSS/SVG, ready for free static hosting on Vercel.
 
 ## Structure
 
 | File | Purpose |
 |------|---------|
-| `index.html` | Landing page: hero, two-tile product grid (links to nexusheart.me / surevault.me), mission |
+| `index.html` | Landing page: hero, three-tile product grid (links to nexusheart.me / surevault.me / suiyueliu.com), mission |
 | `privacy.html` | Privacy policy (served at `/privacy` via `cleanUrls`) |
 | `styles.css` | All styling (responsive) |
 | `favicon.svg` | Logo mark / favicon |
